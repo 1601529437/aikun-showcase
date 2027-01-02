@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="hairL" x1="5" y1="2" x2="16" y2="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#E2E8F0"/>
+      <stop offset="1" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="hairR" x1="27" y1="2" x2="16" y2="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="0.6" stop-color="#CBD5E1"/>
+      <stop offset="1" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="ov" x1="8" y1="13" x2="24" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.52" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#bg)"/>
+  <g transform="translate(1.6, 1.2) scale(0.9)">
+    <rect x="9.3" y="10.2" width="2.9" height="6.2" rx="1.4" fill="#93C5FD"/>
+    <rect x="19.8" y="10.2" width="2.9" height="6.2" rx="1.4" fill="#93C5FD"/>
+    <path d="M8.6 15.2 C8.6 14.2 9.4 13.4 10.4 13.4 H21.6 C22.6 13.4 23.4 14.2 23.4 15.2 V18.8 C24.3 19.3 24.8 20.1 24.8 21.1 V28.1 C24.8 29.2 23.9 30.1 22.8 30.1 H18.9 C18 30.1 17.3 29.4 17.2 28.5 L16.7 24.7 C16.6 24.2 15.4 24.2 15.3 24.7 L14.8 28.5 C14.7 29.4 14 30.1 13.1 30.1 H9.2 C8.1 30.1 7.2 29.2 7.2 28.1 V21.1 C7.2 20.1 7.7 19.3 8.6 18.8 V15.2 Z" fill="url(#ov)"/>
+    <circle cx="10.8" cy="16.1" r="1.4" fill="#0B1120"/>
+    <circle cx="21.2" cy="16.1" r="1.4" fill="#0B1120"/>
+    <circle cx="10.8" cy="16.1" r="0.75" fill="#FACC15"/>
+    <circle cx="21.2" cy="16.1" r="0.75" fill="#FACC15"/>
+    <path d="M12.7 18.3 H19.3 V20.7 C19.3 22 17.9 22.9 16 22.9 C14.1 22.9 12.7 22 12.7 20.7 V18.3 Z" fill="rgba(11,17,32,0.32)"/>
+    <path d="M15.75 4.2 C13.5 1.8 8.7 2.2 6.4 5.2 C4.9 7.2 4.7 9.9 5.3 11.7 C6.9 11.4 8.6 10.2 10.3 8.6 C12 7.1 13.8 6.4 15.65 6.8 C15.72 5.9 15.75 5 15.75 4.2 Z" fill="url(#hairL)"/>
+    <path d="M16.25 4.2 C18.5 1.8 23.3 2.2 25.6 5.2 C27.1 7.2 27.3 9.9 26.7 11.7 C25.1 11.4 23.4 10.2 21.7 8.6 C20 7.1 18.2 6.4 16.35 6.8 C16.28 5.9 16.25 5 16.25 4.2 Z" fill="url(#hairR)"/>
+  </g>
+</svg>

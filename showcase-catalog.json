@@ -1,0 +1,1912 @@
+{
+  "brand": "AI坤",
+  "mode": "showcase",
+  "generatedAt": "2027-01-02T16:16:11.523Z",
+  "categories": [
+    "Gemini",
+    "账号邮箱",
+    "视频创作",
+    "Claude",
+    "ChatGPT",
+    "接码",
+    "编程",
+    "Grok · X",
+    "办公学习",
+    "AI 工具",
+    "Telegram",
+    "虚拟卡",
+    "账号工具"
+  ],
+  "products": [
+    {
+      "id": "antigravity-pro",
+      "category": "Gemini",
+      "brand": "Gemini",
+      "name": "反重力 Pro 成品号",
+      "nameEn": "Antigravity Pro Ready Account",
+      "desc": "已解锁 Antigravity 反重力 Pro 权益的成品号，仅保首登（交付后 24 小时内）；需纯净节点，扫脸/二次验证/掉订/封号/改密换绑后失效均不保。",
+      "descEn": "Ready-to-use Antigravity Pro account. 24h first-login warranty only; face-check & bans excluded.",
+      "price": 128,
+      "originalPrice": 188,
+      "unit": "/ 个",
+      "tag": "上新",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "反重力 Pro 独享成品号",
+          "price": 128,
+          "save": "仅保首登 24h·扫脸不保"
+        }
+      ]
+    },
+    {
+      "id": "apple-id-us",
+      "category": "账号邮箱",
+      "brand": "Apple ID",
+      "name": "美区老号 · 已购小火箭",
+      "nameEn": "US Apple ID (Shadowrocket Purchased)",
+      "desc": "纯净美区独享老号，已含正版小火箭。切记仅登录 App Store，严禁登录系统 iCloud（锁机自负）！仅保首登（交付后 24 小时内）。",
+      "descEn": "Dedicated US Apple ID with Shadowrocket. App Store ONLY; 24h first-login warranty.",
+      "price": 39.9,
+      "originalPrice": 58,
+      "unit": "/ 个",
+      "tag": "现货",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "美区独享号（含小火箭）",
+          "price": 39.9,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "capcut-pro-6m",
+      "category": "视频创作",
+      "brand": "CapCut",
+      "name": "Pro 6 个月",
+      "nameEn": "CapCut Pro · 6 months",
+      "desc": "绑定手机号使用，不换号不换区，剪辑特效全解锁。保守质保 15 天（非违规掉订补差，封号与政策调整不保；6/12 个月按首月核保）。",
+      "descEn": "Bind to your own account, all Pro effects unlocked. 15-day conservative warranty.",
+      "price": 75,
+      "originalPrice": 118,
+      "unit": "",
+      "tag": "特惠",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 15,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "1 个月",
+          "price": 18.9,
+          "save": "尝鲜入门"
+        },
+        {
+          "label": "6 个月",
+          "price": 75,
+          "save": "最受欢迎"
+        },
+        {
+          "label": "12 个月",
+          "price": 139,
+          "save": "超值年卡"
+        }
+      ]
+    },
+    {
+      "id": "claude-kyc-cdk",
+      "category": "Claude",
+      "brand": "Claude",
+      "name": "KYC 代过 CDK",
+      "nameEn": "Claude Subscription KYC CDK",
+      "desc": "辅助自有 Claude 账号通过 Pro / Max 身份验证，单次交付。仅保本次认证通过（24h 内未过可补验一次或退）；不保后续二次复验、掉 K、官方封号（含非违规）。",
+      "descEn": "One-time assisted Claude Pro/Max KYC verification. Covers initial pass only; re-verification or bans excluded.",
+      "price": 59,
+      "originalPrice": 118,
+      "unit": "/ 次",
+      "tag": "热销",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "单次认证 CDK",
+          "price": 59,
+          "save": "仅保本次通过"
+        }
+      ]
+    },
+    {
+      "id": "claude-max-5x",
+      "category": "Claude",
+      "brand": "Claude",
+      "name": "Max 5x / 20x 直充",
+      "nameEn": "Claude Max 5x / 20x · 1 month",
+      "desc": "独享高配席位直充，含 Claude Code 高频用量。30 天仅保非违规掉订阅，任何官方封号（含正常使用中被停用）与降额限流一律不保。",
+      "descEn": "Dedicated seat with Claude Code usage. 30-day drop warranty only; all official bans excluded.",
+      "price": 899,
+      "originalPrice": 1120,
+      "unit": "/ 月",
+      "tag": "高配",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 30,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Max 5x · 1 个月",
+          "price": 899,
+          "save": "30 天订阅保·封号不保"
+        },
+        {
+          "label": "Max 20x · 1 个月",
+          "price": 1799,
+          "save": "重度开发·封号不保"
+        }
+      ]
+    },
+    {
+      "id": "claude-pro-topup",
+      "category": "Claude",
+      "brand": "Claude",
+      "name": "Pro 月付直充",
+      "nameEn": "Claude Pro Monthly Top-up",
+      "desc": "个人 Claude 账号代充 Pro 订阅（需已过 KYC 且无冲突订阅）。30 天仅保非违规掉订阅（按剩余天数补差），任何官方封号（含正常使用中被停用）一律不保。",
+      "descEn": "Direct monthly Claude Pro top-up (KYC required). 30-day drop warranty only; all official bans excluded.",
+      "price": 175,
+      "originalPrice": 228,
+      "unit": "/ 月",
+      "tag": "上新",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 30,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Pro 月付直充（1 个月）",
+          "price": 175,
+          "save": "主力推荐"
+        },
+        {
+          "label": "Pro 季付直充（3 个月）",
+          "price": 498,
+          "save": "省 ¥27"
+        }
+      ]
+    },
+    {
+      "id": "codex-credit",
+      "category": "ChatGPT",
+      "brand": "ChatGPT",
+      "name": "Codex 额度包",
+      "nameEn": "OpenAI Codex Credit Pack",
+      "desc": "专供 Codex CLI / 云端编程任务的独立额度补给。7 天内仅保额度到账，已消耗部分与官方策略调整/封号不退不保。",
+      "descEn": "Dedicated credit packs for Codex CLI. 7-day credit-arrival warranty only.",
+      "price": 95,
+      "originalPrice": 148,
+      "unit": "/ 包",
+      "tag": "上新",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Codex 标准额度包",
+          "price": 95,
+          "save": ""
+        },
+        {
+          "label": "Codex 双倍开发包",
+          "price": 178,
+          "save": "省 ¥12"
+        }
+      ]
+    },
+    {
+      "id": "codex-sms",
+      "category": "接码",
+      "brand": "OpenAI",
+      "name": "短信验证接码",
+      "nameEn": "OpenAI SMS Verification",
+      "desc": "单次接码，30 秒内回码，未收到自动退回额度（不保证后续账号风控）。",
+      "descEn": "One-time SMS verification, code arrives within 30s.",
+      "price": 2.9,
+      "originalPrice": 5.9,
+      "unit": "/ 次",
+      "tag": "接码",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "单次",
+          "price": 2.9,
+          "save": ""
+        },
+        {
+          "label": "10 次包",
+          "price": 24,
+          "save": "省 ¥5"
+        }
+      ]
+    },
+    {
+      "id": "cursor-pro-1m",
+      "category": "编程",
+      "brand": "Cursor",
+      "name": "Pro 订阅 · 1 个月",
+      "nameEn": "Cursor Pro · 1 month",
+      "desc": "程序员主力 AI IDE，Fast Requests 满血额度，自带号直充。仅保非违规掉订阅（12 个月档按首月 30 天核保），官方封号与降额限流不保。",
+      "descEn": "Full Cursor Pro fast requests on your own account.",
+      "price": 79,
+      "originalPrice": 128,
+      "unit": "/ 月",
+      "tag": "热销",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 30,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "1 个月",
+          "price": 79,
+          "save": "稳妥直充"
+        },
+        {
+          "label": "12 个月",
+          "price": 868,
+          "save": "省 ¥80"
+        }
+      ]
+    },
+    {
+      "id": "figma-pro-edu-2y",
+      "category": "视频创作",
+      "brand": "Figma",
+      "name": "Pro 教育版 · 2 年",
+      "nameEn": "Figma Pro Education · 2 Years",
+      "desc": "24 个月专业协作权限，每月享 3,000 AI 设计积分与 Figma Make。资格随政策动态变化。",
+      "descEn": "2-year Figma Pro Education plan with 3,000 monthly AI credits.",
+      "price": 74.9,
+      "originalPrice": 128,
+      "unit": "/ 2年",
+      "tag": "热卖",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 15,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "24 个月教育专业版",
+          "price": 74.9,
+          "save": "设计首选"
+        }
+      ]
+    },
+    {
+      "id": "gemini-pro-12m",
+      "category": "Gemini",
+      "brand": "Gemini",
+      "name": "Pro 体验/正规订阅",
+      "nameEn": "Gemini Pro CDK / Subscription",
+      "desc": "短效体验仅保首登（1 小时内显示 Pro 权益），掉订不赔、不支持反重力；正规月卡 30 天订阅质保（封号不保）；3 个月渠道货仅保首月 30 天。任何档位云盘失效均退回 15GB，勿存唯一重要文件。",
+      "descEn": "Short promo (1h first-login only) & monthly/quarterly tiers (official bans excluded; Drive reverts to 15GB).",
+      "price": 49,
+      "originalPrice": 138,
+      "unit": "/ 起",
+      "tag": "热销",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "短效 / 无反重力 Pro（首登 1 小时）",
+          "price": 49,
+          "save": "尝鲜·掉订不赔"
+        },
+        {
+          "label": "正规月卡（质保 30 天）",
+          "price": 134,
+          "save": "30 天订阅保·封号不保"
+        },
+        {
+          "label": "3 个月渠道货（仅保首月 30 天）",
+          "price": 348,
+          "save": "按月核验·非整季保"
+        }
+      ]
+    },
+    {
+      "id": "gemini-student",
+      "category": "Gemini",
+      "brand": "Gemini",
+      "name": "学生认证代过",
+      "nameEn": "Gemini Student Verification",
+      "desc": "协助个人 Google 账号通过 SheerID 学生优惠认证（仅认证，不含绑卡激活）。仅保本次认证通过（24h 内未过可退，须满足无家庭组/非学校号/支持地区/已满 18 岁）；绑卡失败、资格复核撤销、云盘回退 15GB 及封号均不保。",
+      "descEn": "SheerID student verification only (card binding excluded). Covers initial pass only.",
+      "price": 65,
+      "originalPrice": 99,
+      "unit": "/ 次",
+      "tag": "热销",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "单次学生资格认证",
+          "price": 65,
+          "save": "仅保认证·不包绑卡"
+        }
+      ]
+    },
+    {
+      "id": "gemini-ultra-5x",
+      "category": "Gemini",
+      "brand": "Gemini",
+      "name": "Ultra 5x / 家庭组",
+      "nameEn": "Gemini Ultra 5x & Family Plan",
+      "desc": "Google AI Ultra 顶配算力，含家庭组席位、5x 与 20x 独享三档。30 天仅保非违规掉订，官方封号与降额不保；家庭组 12 个月仅限换组一次、积分共用、被管理员移出不保。",
+      "descEn": "Google AI Ultra Family, 5x & 20x tiers. 30-day drop warranty only; bans and family removals excluded.",
+      "price": 279,
+      "originalPrice": 428,
+      "unit": "/ 起",
+      "tag": "旗舰",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 30,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Ultra 家庭组席位",
+          "price": 279,
+          "save": "高性价比"
+        },
+        {
+          "label": "Gemini Ultra 5x 独享",
+          "price": 648,
+          "save": "5× 顶配额度"
+        },
+        {
+          "label": "Gemini Ultra 20x 独享",
+          "price": 1099,
+          "save": "20× 顶配"
+        }
+      ]
+    },
+    {
+      "id": "gmail-rand",
+      "category": "账号邮箱",
+      "brand": "账号邮箱",
+      "name": "随机区 Gmail",
+      "nameEn": "Random-Region Gmail",
+      "desc": "账号 + 密码 + 辅助邮箱；仅保首登（交付后 24 小时内），逾期/改密换绑后失效不保。",
+      "descEn": "Account + password + recovery email. 24h first-login warranty only.",
+      "price": 12.9,
+      "originalPrice": 22,
+      "unit": "",
+      "tag": "现货",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "单账号",
+          "price": 12.9,
+          "save": "带辅助邮箱·临时注册"
+        }
+      ]
+    },
+    {
+      "id": "gmail-us-2026",
+      "category": "账号邮箱",
+      "brand": "账号邮箱",
+      "name": "美区 Gmail",
+      "nameEn": "US Gmail Account (Clean + 2FA)",
+      "desc": "账号 + 密码 + 2FA 密钥，纯净美区 IP 注册；仅保首登（交付后 24 小时内），逾期/改密换绑后失效不保。",
+      "descEn": "Email + Password + 2FA secret, clean US registration. 24h first-login warranty only.",
+      "price": 16.9,
+      "originalPrice": 28,
+      "unit": "",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "单账号",
+          "price": 16.9,
+          "save": "纯净美区·含 2FA"
+        },
+        {
+          "label": "5 个装",
+          "price": 79,
+          "save": "省 ¥5.5"
+        }
+      ]
+    },
+    {
+      "id": "gpt-plus-cdk",
+      "category": "ChatGPT",
+      "brand": "ChatGPT",
+      "name": "Plus 月付直充",
+      "nameEn": "ChatGPT Plus Monthly Top-up",
+      "desc": "自带账号免密直充，保留历史记录。仅「1 个月」直充档享 30 天订阅质保（非违规掉订按剩余天数补差，官方封号不保）；3/6 个月按首月核保；Business 席位 7 天（被移出不保）；拼车 3 天（挤号/被踢不保）；邀请额度一次性到账即完成。",
+      "descEn": "Direct top-up for your own account. 30-day sub warranty applies to 1-month direct top-up only (official bans excluded).",
+      "price": 125,
+      "originalPrice": 168,
+      "unit": "/ 月",
+      "tag": "热销",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 30,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "1 个月",
+          "price": 125,
+          "save": "30 天订阅保·封号不保"
+        },
+        {
+          "label": "3 个月",
+          "price": 358,
+          "save": "按首月核保·省 ¥17"
+        },
+        {
+          "label": "6 个月",
+          "price": 689,
+          "save": "按首月核保·省 ¥61"
+        },
+        {
+          "label": "Business 席位",
+          "price": 85,
+          "save": "7 天席位保·移出不保"
+        },
+        {
+          "label": "Plus 拼车（共享车位）",
+          "price": 54.9,
+          "save": "3 天车位·不保封号"
+        },
+        {
+          "label": "Plus 邀请额度",
+          "price": 0.99,
+          "save": "一次性·到账即完成"
+        }
+      ]
+    },
+    {
+      "id": "gpt-plus-month",
+      "category": "ChatGPT",
+      "brand": "ChatGPT",
+      "name": "Plus 月付成品号",
+      "nameEn": "ChatGPT Plus Monthly Ready Account",
+      "desc": "独立邮箱注册已开通 Plus 的月付成品号，含 15 天非违规掉订补差。账号归属上游存在找回风险，官方封号与改密失保除外。",
+      "descEn": "Ready-to-use monthly ChatGPT Plus account with 15-day warranty.",
+      "price": 79,
+      "originalPrice": 118,
+      "unit": "/ 个",
+      "tag": "热销",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 15,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "独享月付成品号",
+          "price": 79,
+          "save": "到手即用"
+        }
+      ]
+    },
+    {
+      "id": "gpt-plus-short",
+      "category": "ChatGPT",
+      "brand": "ChatGPT",
+      "name": "短效 Plus 体验号",
+      "nameEn": "ChatGPT Short-Term Plus Account",
+      "desc": "低门槛短效 Plus 体验号，有效期数小时至数天。仅保首登（24h 内，上游多为 30min–1h 窗口），掉订/封号/改密均不保，不支持囤卡，勿存长期资料。",
+      "descEn": "Short-term Plus account for quick trials. First-login check only; drops and bans excluded.",
+      "price": 37.9,
+      "originalPrice": 55,
+      "unit": "/ 个",
+      "tag": "上新",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "短效 Plus 体验号",
+          "price": 37.9,
+          "save": "仅保首登·收到即验"
+        }
+      ]
+    },
+    {
+      "id": "gpt-pro10x-cdk",
+      "category": "ChatGPT",
+      "brand": "ChatGPT",
+      "name": "Pro 100",
+      "nameEn": "ChatGPT Pro 100 (10x/20x/50x) · 1 month",
+      "desc": "对应官方 Pro 100/200/500 档，任意非区 Plus 可升级。默认 7 天非违规掉订补差（仅 Pro 10x 档经供应商确认后可升 30 天）；官方封号、降额/改倍率、限流与自退款均不保。",
+      "descEn": "Official Pro 100/200/500 tiers. Default 7-day drop warranty; bans and quota changes excluded.",
+      "price": 685,
+      "originalPrice": 780,
+      "unit": "/ 月",
+      "tag": "旗舰",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Pro 10x",
+          "price": 685,
+          "save": "Pro 100·7天默认"
+        },
+        {
+          "label": "Pro 20x",
+          "price": 1099,
+          "save": "7 天质保·封号不保"
+        },
+        {
+          "label": "Pro 50x",
+          "price": 3199,
+          "save": "500刀个人档·7天"
+        }
+      ]
+    },
+    {
+      "id": "gpt-team-seats",
+      "category": "ChatGPT",
+      "brand": "ChatGPT",
+      "name": "Team 席位 / 拼车",
+      "nameEn": "ChatGPT Team Seat Plans",
+      "desc": "四档质保不同：短效 Team 仅保首登 1 小时；5X 非轮转车不设按天质保（不保降智限流）；10X 车保 2–6 小时（仅保封/炸）；正规席位保 28–30 天（管理员移出/空间停用不保）。数据勿存唯一副本。",
+      "descEn": "Four tiers with distinct warranty windows (1h / no daily / 2-6h / 28-30d official seat).",
+      "price": 37.9,
+      "originalPrice": 62,
+      "unit": "/ 起",
+      "tag": "多档",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Team 5X 非轮转车",
+          "price": 37.9,
+          "save": "无按天质保·不保降智"
+        },
+        {
+          "label": "短效 Team 体验位",
+          "price": 14.9,
+          "save": "仅保首登 1 小时"
+        },
+        {
+          "label": "Team 10X 车",
+          "price": 34.9,
+          "save": "保 2–6h·仅保封/炸"
+        },
+        {
+          "label": "Team 正规席位（质保 30 天）",
+          "price": 85,
+          "save": "28–30 天·移出不保"
+        }
+      ]
+    },
+    {
+      "id": "grok-super",
+      "category": "Grok · X",
+      "brand": "Grok · X",
+      "name": "SuperGrok",
+      "nameEn": "SuperGrok · 1 month",
+      "desc": "含 Grok 4 深度推理与 X 订阅权益。交付后 3 天内非违规掉订按剩余天数补差（Heavy/15x 按上游口径仅保 48h–3 天）；官方封号、降智限流与 X 冻结均不保。",
+      "descEn": "Includes Grok 4 reasoning and X perks. 3-day drop warranty; bans and throttling excluded.",
+      "price": 148,
+      "originalPrice": 218,
+      "unit": "/ 月",
+      "tag": "推荐",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 3,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Plus",
+          "price": 49,
+          "save": "入门档·首登 24h"
+        },
+        {
+          "label": "SuperGrok",
+          "price": 148,
+          "save": "3 天质保·封号不保"
+        },
+        {
+          "label": "SuperGrok 15x",
+          "price": 449,
+          "save": "3 天质保·高频创作"
+        },
+        {
+          "label": "Heavy",
+          "price": 599,
+          "save": "48h–3 天·旗舰算力"
+        }
+      ]
+    },
+    {
+      "id": "kiro-pro",
+      "category": "编程",
+      "brand": "Kiro",
+      "name": "Pro 月卡直充",
+      "nameEn": "Kiro Pro Monthly Subscription",
+      "desc": "AWS Kiro AI IDE 规格驱动开发会员。成品号交付仅保首登 24h；额度策略调整、降额清零、官方封号及改密换绑后失效均不保。",
+      "descEn": "Kiro Pro AI IDE account/upgrade. 24h first-login warranty only; bans and credit changes excluded.",
+      "price": 135,
+      "originalPrice": 188,
+      "unit": "/ 月",
+      "tag": "上新",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Kiro Pro · 1 个月",
+          "price": 135,
+          "save": "首登 24h·额度以官方为准"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-career-3m",
+      "category": "办公学习",
+      "brand": "LinkedIn",
+      "name": "职场季卡 · 3 个月",
+      "nameEn": "LinkedIn Premium Career · 3 Months",
+      "desc": "3 个月官方优惠开通链接，仅限未开通过的新号领取，含求职洞察与 InMail 额度。",
+      "descEn": "3-month LinkedIn Premium Career promo link for eligible new accounts.",
+      "price": 18.9,
+      "originalPrice": 48,
+      "unit": "/ 3个月",
+      "tag": "新品",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "3 个月优惠链接（限新号）",
+          "price": 18.9,
+          "save": "自动发货"
+        }
+      ]
+    },
+    {
+      "id": "muse-31b-account",
+      "category": "AI 工具",
+      "brand": "Muse",
+      "name": "成品号 · 310 亿 Token",
+      "nameEn": "Muse AI Account (31B Tokens)",
+      "desc": "自带 310 亿额度 + 2FA 密钥，开箱即用免助力。默认仅保 24h 首登（改密/换绑/多端共享即失保），封号/清号不保；10 亿/40 亿为入门档仅保首登。",
+      "descEn": "Ready-to-use Muse account with 31B tokens and 2FA. Default 24h first-login only; password/email changes void warranty.",
+      "price": 19.9,
+      "originalPrice": 29.9,
+      "unit": "/ 号",
+      "tag": "主推",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "310 亿旗舰号（含 2FA）",
+          "price": 19.9,
+          "save": "外采现货·24h 首登"
+        },
+        {
+          "label": "310 亿长质保（7 天·禁改密换绑）",
+          "price": 29.9,
+          "save": "仅保封号掉额·改密失保"
+        },
+        {
+          "label": "40 亿新号拉满",
+          "price": 5.9,
+          "save": "新号顶配·24h 首登"
+        },
+        {
+          "label": "10 亿入门号",
+          "price": 1.29,
+          "save": "入门·仅保首登"
+        }
+      ]
+    },
+    {
+      "id": "muse-invite-boost",
+      "category": "AI 工具",
+      "brand": "Muse",
+      "name": "Invite Boost · 10亿 Token",
+      "nameEn": "Muse Invite Boost (+1B Tokens)",
+      "desc": "为你的 Muse 邀请码助力，每次 +10 亿 Token，秒发卡密自助核销。仅保本次到账（24h 内未到账按次补差，到账即完成交付），后续封号/额度回收不保。小字提醒：据社区近期实测（非官方公告），新注册账号邀请上限可能仅 3 次（约 30–40 亿），12-16 前老号可达 30 次；下单前请以自己账号邀请页显示的剩余次数为准，填错/超拍不退。",
+      "descEn": "Boost your Muse invite code by +1B tokens per redemption. Delivery-only (24h credit check); bans/reclaims excluded. Note: recent community tests (not an official Meta announcement) indicate newer accounts may cap at 3 invites while pre-Dec-16 accounts support up to 30; check your invite quota before ordering.",
+      "price": 0.99,
+      "originalPrice": 2.9,
+      "unit": "/ 次",
+      "tag": "爆款",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "1 次 (+10亿)",
+          "price": 0.99,
+          "save": "到账即完成"
+        },
+        {
+          "label": "3 次 (+30亿) · 新号专用",
+          "price": 2.9,
+          "save": "新号上限 3 次"
+        },
+        {
+          "label": "5 次 (+50亿)",
+          "price": 3.99,
+          "save": "到账即完成"
+        },
+        {
+          "label": "30 次 (+300亿)",
+          "price": 10.9,
+          "save": "仅限老号·超拍不退"
+        }
+      ]
+    },
+    {
+      "id": "outlook-oauth2",
+      "category": "账号邮箱",
+      "brand": "Outlook",
+      "name": "OAuth2 令牌号",
+      "nameEn": "Outlook OAuth2 Token Account",
+      "desc": "含 email + password + client_id + refresh_token，支持取件台与 API；仅保首登（交付后 24 小时内），逾期/改密换绑后失效不保。",
+      "descEn": "Includes OAuth2 refresh token. 24h first-login warranty only.",
+      "price": 1.49,
+      "originalPrice": 2.9,
+      "unit": "/ 个",
+      "tag": "新品",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "单账号",
+          "price": 1.49,
+          "save": ""
+        },
+        {
+          "label": "10 个装",
+          "price": 12.9,
+          "save": "省 ¥2"
+        },
+        {
+          "label": "50 个装",
+          "price": 54.9,
+          "save": "省 ¥19.6"
+        }
+      ]
+    },
+    {
+      "id": "perplexity-pro-1y",
+      "category": "AI 工具",
+      "brand": "Perplexity",
+      "name": "Pro 一年",
+      "nameEn": "Perplexity Pro · 1 year",
+      "desc": "深度联网研究利器，带权威引用来源。仅保 15 天非违规掉订（成品号仅保首登 24h），官方封号与政策调整不保。",
+      "descEn": "1-year Pro research plan. 15-day drop warranty; bans excluded.",
+      "price": 258,
+      "originalPrice": 368,
+      "unit": "/ 年",
+      "tag": "热销",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 15,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "1 个月",
+          "price": 185,
+          "save": "先试后买"
+        },
+        {
+          "label": "12 个月",
+          "price": 258,
+          "save": "超值年卡"
+        }
+      ]
+    },
+    {
+      "id": "tg-premium",
+      "category": "Telegram",
+      "brand": "Telegram",
+      "name": "Premium 会员直充",
+      "nameEn": "Telegram Premium Direct Gift",
+      "desc": "无需密码，仅需提供 @username 官方直赠，3/6/12 个月可选。30 天仅保首月到账及非违规掉订（6/12 个月按首月核保），官方封号不保。",
+      "descEn": "Official direct gift via @username, no password needed.",
+      "price": 108,
+      "originalPrice": 158,
+      "unit": "/ 3个月起",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 30,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "3 个月",
+          "price": 108,
+          "save": ""
+        },
+        {
+          "label": "6 个月",
+          "price": 189,
+          "save": "省 ¥27"
+        },
+        {
+          "label": "12 个月",
+          "price": 299,
+          "save": "最划算"
+        }
+      ]
+    },
+    {
+      "id": "vcard-global",
+      "category": "虚拟卡",
+      "brand": "虚拟卡",
+      "name": "全球虚拟信用卡",
+      "nameEn": "Global Virtual Credit Card",
+      "desc": "14 国精选卡段，开卡费不含余额。7 天仅限卡号/状态正常；绑卡被拒、商户拒付、卡段拉黑、发卡行冻结均不保，开卡即不退；卡内余额安全由发卡方承担。",
+      "descEn": "14-country BINs (opening fee excludes balance). 7-day card-status check only; declines/freezes excluded.",
+      "price": 46.9,
+      "originalPrice": 79,
+      "unit": "",
+      "tag": "新品",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "开卡费（不含余额）",
+          "price": 46.9,
+          "save": "仅保卡状态 7 天"
+        },
+        {
+          "label": "开卡 + $20 预充",
+          "price": 209,
+          "save": "即开即用·开卡不退"
+        }
+      ]
+    },
+    {
+      "id": "veo3-45k",
+      "category": "视频创作",
+      "brand": "Google Flow",
+      "name": "Veo 3.1 · 45,000 积分号",
+      "nameEn": "Google Flow / Veo 3.1 (45K Credits Account)",
+      "desc": "含 45,000 视频生成积分，仅保首登（交付后 24 小时内登录并显示积分可用）。后续积分回收、掉订、封号及云盘退回 15GB 均不保。",
+      "descEn": "45,000 video credits for Google Flow / Veo 3.1. 24h first-login check only.",
+      "price": 89,
+      "originalPrice": 138,
+      "unit": "/ 号",
+      "tag": "新品",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "45,000 积分号（首登 24h）",
+          "price": 89,
+          "save": "仅保首登·积分不保后续"
+        }
+      ]
+    },
+    {
+      "id": "virtual-card-bin",
+      "category": "虚拟卡",
+      "brand": "Card",
+      "name": "虚拟信用卡（多卡段）",
+      "nameEn": "Virtual Credit Card (Multi-BIN)",
+      "desc": "支持 556766 美区 Master / 485997 美区 Visa / 531993 港区 Master，适配 OpenAI/Claude/AWS。",
+      "descEn": "US & HK BIN virtual cards for OpenAI, Claude, Cursor & AWS.",
+      "price": 8.9,
+      "originalPrice": 24,
+      "unit": "/ 张起",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": true,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "485997 · US Visa（AWS/Google）",
+          "price": 8.9,
+          "save": ""
+        },
+        {
+          "label": "531993 · HK Master（验证卡）",
+          "price": 6.9,
+          "save": ""
+        },
+        {
+          "label": "556766 · US Master（OpenAI/Cursor）",
+          "price": 12.9,
+          "save": "过验率最高"
+        }
+      ]
+    },
+    {
+      "id": "adobe-express",
+      "category": "办公学习",
+      "brand": "Adobe",
+      "name": "Adobe Express 月卡",
+      "nameEn": "Adobe Express · 1 Month",
+      "desc": "Adobe Express 快捷设计、模板与去背工具订阅（月订口径比价），绑定 Adobe 账号使用；掉订按剩余天数补差，含 7 天质保。",
+      "descEn": "Adobe Express subscription for quick design and templates (monthly benchmark). 7-day warranty.",
+      "price": 2.9,
+      "originalPrice": 6,
+      "unit": "/ 月",
+      "tag": "特惠",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Adobe Express 订阅 · 1 个月",
+          "price": 2.9,
+          "save": "设计神器"
+        }
+      ]
+    },
+    {
+      "id": "antigravity-white",
+      "category": "Gemini",
+      "brand": "Gemini",
+      "name": "反重力白号",
+      "nameEn": "Antigravity White Account (No Pro)",
+      "desc": "已过二验、可直接登录 Google Antigravity 的纯净白号，不含 Gemini Pro 订阅；部分带 RT 恢复凭证。到手请立即改密并绑定辅助邮箱，首登质保 3 天。",
+      "descEn": "Clean Antigravity-ready Google account without Pro subscription. 3-day first-login warranty.",
+      "price": 23.9,
+      "originalPrice": 45,
+      "unit": "/ 个",
+      "tag": "新品",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 3,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "反重力白号（不含 Pro · 已过二验）",
+          "price": 23.9,
+          "save": "即买即用"
+        }
+      ]
+    },
+    {
+      "id": "apple-id-hk",
+      "category": "账号邮箱",
+      "brand": "Apple ID",
+      "name": "香港区半年老号",
+      "nameEn": "Hong Kong Apple ID (Aged 6M)",
+      "desc": "纯净港区半年老号，附 3 题密保与生日；仅限 App Store 登录，严禁登录系统 iCloud（锁机自负），仅保 24h 首登。",
+      "descEn": "Aged Hong Kong Apple ID with security questions for HK App Store.",
+      "price": 14.9,
+      "originalPrice": 22,
+      "unit": "/ 个",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "香港区半年老号",
+          "price": 14.9,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "apple-id-jp",
+      "category": "账号邮箱",
+      "brand": "Apple ID",
+      "name": "日本区半年老号",
+      "nameEn": "Japan Apple ID (Aged 6M)",
+      "desc": "纯净日区半年老号，附 3 题密保与生日；仅限 App Store 登录，严禁登录系统 iCloud（锁机自负），仅保 24h 首登。",
+      "descEn": "Aged Japan Apple ID with security questions for JP App Store.",
+      "price": 14.9,
+      "originalPrice": 22,
+      "unit": "/ 个",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "日本区半年老号",
+          "price": 14.9,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "apple-id-kr",
+      "category": "账号邮箱",
+      "brand": "Apple ID",
+      "name": "韩国区半年老号",
+      "nameEn": "Korea Apple ID (Aged 6M)",
+      "desc": "纯净韩区半年老号，附 3 题密保与生日；仅限 App Store 登录，严禁登录系统 iCloud（锁机自负），仅保 24h 首登。",
+      "descEn": "Aged Korea Apple ID with security questions for KR App Store.",
+      "price": 14.9,
+      "originalPrice": 22,
+      "unit": "/ 个",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "韩国区半年老号",
+          "price": 14.9,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "apple-id-us-basic",
+      "category": "账号邮箱",
+      "brand": "Apple ID",
+      "name": "美区半年老号",
+      "nameEn": "US Apple ID (Aged 6M)",
+      "desc": "纯净美区半年老号，附 3 题密保与生日；仅限 App Store 登录，严禁登录系统 iCloud（锁机自负），仅保 24h 首登。",
+      "descEn": "Aged US Apple ID with 3 security questions. App Store login only.",
+      "price": 14.9,
+      "originalPrice": 22,
+      "unit": "/ 个",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "美区半年老号（不含付费 App）",
+          "price": 14.9,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "claude-free-account",
+      "category": "Claude",
+      "brand": "Claude",
+      "name": "免费成品账号",
+      "nameEn": "Claude Ready Free Account",
+      "desc": "海外纯净环境已过手机验证的 Claude 成品免费号，免接码直接登录体验；首登质保 24 小时，建议搭配纯净节点。",
+      "descEn": "Phone-verified clean Claude free account ready to sign in.",
+      "price": 4.9,
+      "originalPrice": 10,
+      "unit": "/ 个",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "单成品号",
+          "price": 4.9,
+          "save": ""
+        },
+        {
+          "label": "5 个装",
+          "price": 22.9,
+          "save": "省 ¥1.6"
+        }
+      ]
+    },
+    {
+      "id": "claude-kyc-account",
+      "category": "Claude",
+      "brand": "Claude",
+      "name": "已过 KYC 空白普号",
+      "nameEn": "Claude KYC-Passed Blank Account",
+      "desc": "已通过 Persona 身份验证的 Claude 空白普号，不含 Pro/Max 会员，适合直充前置。可能触发二次复验，仅首登质保 3 天，到手请立即改密并换绑辅助邮箱。",
+      "descEn": "Claude blank free account that already passed KYC, no membership included. 3-day warranty.",
+      "price": 135,
+      "originalPrice": 168,
+      "unit": "/ 个",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 3,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "已过 KYC 空白普号（不含会员）",
+          "price": 135,
+          "save": "直充前置号"
+        }
+      ]
+    },
+    {
+      "id": "claude-pro-account",
+      "category": "Claude",
+      "brand": "Claude",
+      "name": "Pro 满月成品号",
+      "nameEn": "Claude Pro Ready Account (Full Month)",
+      "desc": "免 KYC、已开好 Claude Pro 满月订阅的成品号。3 天内仅保首登及非违规掉订，官方封号（含正常使用中被停用）、共享多端与原邮箱找回一律不保。",
+      "descEn": "Claude Pro ready account (no KYC). 3-day first-login/drop check; bans and reclaims excluded.",
+      "price": 288,
+      "originalPrice": 428,
+      "unit": "/ 个",
+      "tag": "热销",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 3,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Claude Pro 满月成品号（免 KYC）",
+          "price": 288,
+          "save": "到手即用"
+        }
+      ]
+    },
+    {
+      "id": "claude-sms",
+      "category": "接码",
+      "brand": "Claude",
+      "name": "Claude 验证接码",
+      "nameEn": "Claude SMS Verification (Per Code)",
+      "desc": "Claude 注册/登录单次短信验证接码，60–90 秒内回码，未回自动退回额度。仅保本次接码到达，同一号码不可复用。",
+      "descEn": "Single-use SMS receiving for Claude signup/login. Auto-refund if no code arrives.",
+      "price": 2.2,
+      "originalPrice": 4.9,
+      "unit": "/ 次",
+      "tag": "接码",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "单次",
+          "price": 2.2,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "dreamina",
+      "category": "视频创作",
+      "brand": "即梦 Dreamina",
+      "name": "即梦 Dreamina 标准订阅",
+      "nameEn": "Dreamina Standard Subscription · 1 Month",
+      "desc": "即梦 Dreamina 图片/视频生成标准订阅（标准月订口径比价，实际周期以当日供货确认为准），含月度生成积分，含 7 天质保。",
+      "descEn": "Dreamina Standard subscription for image/video generation (monthly benchmark). 7-day warranty.",
+      "price": 179,
+      "originalPrice": 249,
+      "unit": "/ 月",
+      "tag": "热卖",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "即梦 Dreamina 标准订阅 · 1 个月",
+          "price": 179,
+          "save": "视频额度"
+        }
+      ]
+    },
+    {
+      "id": "duolingo-super-1m",
+      "category": "办公学习",
+      "brand": "多邻国",
+      "name": "Super 个人版月卡",
+      "nameEn": "Duolingo Super · 1 Month",
+      "desc": "无限红心、零广告、专属错题复习，支持自带账号直充。",
+      "descEn": "Unlimited hearts, ad-free, direct upgrade on your account.",
+      "price": 19.9,
+      "originalPrice": 32,
+      "unit": "/ 月",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 30,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "1 个月",
+          "price": 19.9,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "edu-email",
+      "category": "账号邮箱",
+      "brand": "教育邮箱",
+      "name": "教育邮箱",
+      "nameEn": "Edu Email Account (.edu)",
+      "desc": "可收发的海外 .edu 教育邮箱账号，仅限合规教育/学术用途与正规教育优惠验证；严禁用于欺诈或伪造身份。存在校方回收风险，首登质保 7 天。",
+      "descEn": "Overseas .edu email account with inbox access. For lawful education use only; 7-day warranty.",
+      "price": 29.9,
+      "originalPrice": 58,
+      "unit": "/ 个",
+      "tag": "工具",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "教育邮箱（.edu 后缀 · 可收信）",
+          "price": 29.9,
+          "save": "合规学术验证用"
+        }
+      ]
+    },
+    {
+      "id": "gemini-antigravity-verify",
+      "category": "Gemini",
+      "brand": "Gemini",
+      "name": "Gemini / 反重力验证",
+      "nameEn": "Gemini / Antigravity Verification (Per Run)",
+      "desc": "协助自有 Google 账号通过 Gemini / 反重力环境与资格验证，按单次交付。仅保本次通过（未过按规补验一次或退），不保后续复验、换区/改密失效或封号。",
+      "descEn": "One-time assisted Gemini / Antigravity verification. Covers initial pass only.",
+      "price": 15.9,
+      "originalPrice": 30,
+      "unit": "/ 次",
+      "tag": "工具",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Gemini / 反重力验证（单次）",
+          "price": 15.9,
+          "save": "不过补验"
+        }
+      ]
+    },
+    {
+      "id": "gemini-plus",
+      "category": "Gemini",
+      "brand": "Gemini",
+      "name": "Gemini Plus 月卡",
+      "nameEn": "Google AI Plus · 1 Month",
+      "desc": "Google AI Plus 档位正规月卡，直充到自有 Google 账号：含 Gemini 高级模型、更高额度与 Google One 云盘。到期云盘容量回退，请勿存放唯一重要文件；含 15 天质保。",
+      "descEn": "Google AI Plus 1-month top-up on your own Google account. 15-day warranty.",
+      "price": 56.9,
+      "originalPrice": 78,
+      "unit": "/ 月",
+      "tag": "推荐",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 15,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Gemini Plus · 1 个月",
+          "price": 56.9,
+          "save": "轻量主力"
+        }
+      ]
+    },
+    {
+      "id": "github-copilot",
+      "category": "编程",
+      "brand": "GitHub",
+      "name": "Copilot Pro 月卡",
+      "nameEn": "GitHub Copilot Pro · 1 Month",
+      "desc": "GitHub Copilot Pro 开发者 AI 补全与对话订阅（月度口径比价，实际交付周期以当日供货确认为准），支持主流 IDE，含 15 天质保。",
+      "descEn": "GitHub Copilot Pro subscription for developers (monthly benchmark). 15-day warranty.",
+      "price": 139,
+      "originalPrice": 199,
+      "unit": "/ 月",
+      "tag": "推荐",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 15,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "GitHub Copilot Pro · 1 个月",
+          "price": 139,
+          "save": "开发者主力"
+        }
+      ]
+    },
+    {
+      "id": "gpt-go",
+      "category": "ChatGPT",
+      "brand": "ChatGPT",
+      "name": "Go 月付",
+      "nameEn": "ChatGPT Go Monthly Top-up",
+      "desc": "低价区官方 Go 月度直充，开通到自有账号：含 GPT 主力模型、更高消息额度与更长记忆，适合轻度日常使用。低价区资格受官方风控影响，掉订按剩余天数补差，含 15 天售后质保。",
+      "descEn": "ChatGPT Go monthly top-up on your own account (low-price region). 15-day after-sales warranty.",
+      "price": 41.9,
+      "originalPrice": 58,
+      "unit": "/ 月",
+      "tag": "新品",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 15,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Go 月付 · 1 个月",
+          "price": 41.9,
+          "save": "轻量主力"
+        }
+      ]
+    },
+    {
+      "id": "hotmail-oauth2",
+      "category": "账号邮箱",
+      "brand": "Hotmail",
+      "name": "长效 OAuth2 邮箱",
+      "nameEn": "Hotmail Long-Term OAuth2 Mailbox",
+      "desc": "支持 IMAP / POP3 / GRAPH 协议自动收信与取件台批导；仅保首登（交付后 24 小时内），逾期/改密换绑后失效不保。",
+      "descEn": "Long-term Hotmail OAuth2 account. 24h first-login warranty only.",
+      "price": 1.29,
+      "originalPrice": 2.5,
+      "unit": "/ 个",
+      "tag": "现货",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "单账号",
+          "price": 1.29,
+          "save": ""
+        },
+        {
+          "label": "10 个装",
+          "price": 10.9,
+          "save": "省 ¥2"
+        }
+      ]
+    },
+    {
+      "id": "kiro-free-account",
+      "category": "编程",
+      "brand": "Kiro",
+      "name": "免费账号",
+      "nameEn": "Kiro Free Account",
+      "desc": "可体验 AWS Kiro AI IDE 基础额度的纯净免费账号，适合先试后买再升级 Pro。首登质保 24 小时，免费额度以官方当日政策为准。",
+      "descEn": "Clean free-tier Kiro account to try AWS AI IDE. 24-hour first-login warranty.",
+      "price": 1.59,
+      "originalPrice": 4,
+      "unit": "/ 个",
+      "tag": "特惠",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Kiro 免费账号（首登体验）",
+          "price": 1.59,
+          "save": "先试后买"
+        }
+      ]
+    },
+    {
+      "id": "kling-ai",
+      "category": "视频创作",
+      "brand": "Kling 可灵",
+      "name": "可灵 AI 标准订阅",
+      "nameEn": "Kling AI Standard Subscription · 1 Month",
+      "desc": "可灵 AI 视频/图片生成标准订阅（标准月订口径比价，实际周期以当日供货确认为准），含月度灵感值额度；异常登录不保，含 7 天质保。",
+      "descEn": "Kling AI Standard subscription for video/image generation (monthly benchmark). 7-day warranty.",
+      "price": 65,
+      "originalPrice": 99,
+      "unit": "/ 月",
+      "tag": "热卖",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "可灵 AI 标准订阅 · 1 个月",
+          "price": 65,
+          "save": "视频额度"
+        }
+      ]
+    },
+    {
+      "id": "ms365-1y",
+      "category": "办公学习",
+      "brand": "Microsoft 365",
+      "name": "个人版 · 1 年",
+      "nameEn": "Microsoft 365 · 1 Year",
+      "desc": "含 Word/Excel/PowerPoint 全套 + 1TB OneDrive 个人云空间。",
+      "descEn": "Full Office suite + 1TB OneDrive storage for 1 year.",
+      "price": 22,
+      "originalPrice": 48,
+      "unit": "/ 年",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 30,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "1 年家庭组席位",
+          "price": 22,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "notion-ai",
+      "category": "办公学习",
+      "brand": "Notion",
+      "name": "Notion AI 月卡",
+      "nameEn": "Notion AI · 1 Month",
+      "desc": "为自有 Notion 工作区开通 Notion AI 写作、总结与会议记录能力（月度口径比价，实际周期以当日供货确认为准）；到期关闭 AI 不影响原笔记，含 15 天质保。",
+      "descEn": "Notion AI add-on for your own workspace (monthly benchmark). 15-day warranty.",
+      "price": 22.9,
+      "originalPrice": 48,
+      "unit": "/ 月",
+      "tag": "工具",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 15,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Notion AI · 1 个月",
+          "price": 22.9,
+          "save": "AI 写作"
+        }
+      ]
+    },
+    {
+      "id": "notion-plus-edu",
+      "category": "办公学习",
+      "brand": "Notion",
+      "name": "Plus 教育版 · 12 个月",
+      "nameEn": "Notion Plus Education · 12 Months",
+      "desc": "无限页面块与文件上传，自带账号升级不丢笔记。仅保开通成功/首登 24h，教育版资格后续被官方回收、降级或二次核验均不保。",
+      "descEn": "Notion Plus Education upgrade. 24h activation check only; future eligibility revocations excluded.",
+      "price": 36,
+      "originalPrice": 69,
+      "unit": "/ 年",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "12 个月",
+          "price": 36,
+          "save": "首登 24h·回收不保"
+        }
+      ]
+    },
+    {
+      "id": "outlook-web",
+      "category": "账号邮箱",
+      "brand": "Outlook",
+      "name": "长效网页号",
+      "nameEn": "Outlook Long-Term Web Account",
+      "desc": "纯净注册长效 Outlook 邮箱，支持网页直接登录；仅保首登（交付后 24 小时内），逾期/改密换绑后失效不保。",
+      "descEn": "Clean long-term Outlook web mailbox. 24h first-login warranty only.",
+      "price": 0.99,
+      "originalPrice": 1.9,
+      "unit": "/ 个",
+      "tag": "现货",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "单账号",
+          "price": 0.99,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "residential-us-ip",
+      "category": "账号工具",
+      "brand": "住宅 IP",
+      "name": "纯净美国静态住宅 IP",
+      "nameEn": "Clean US Static Residential IP",
+      "desc": "独享静态美国住宅 IP，支持 SOCKS5 / HTTP。仅保 7 天内线路连通（不保目标平台风控/绑卡通过率与 IP 长期清洁度）。",
+      "descEn": "Dedicated US static residential IP. 7-day connectivity check only.",
+      "price": 25,
+      "originalPrice": 45,
+      "unit": "/ 月",
+      "tag": "工具",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "美国静态住宅 IP · 1 个月",
+          "price": 25,
+          "save": "防风控必备"
+        },
+        {
+          "label": "7 天体验周卡",
+          "price": 9.9,
+          "save": "先试后买"
+        }
+      ]
+    },
+    {
+      "id": "runway",
+      "category": "视频创作",
+      "brand": "Runway",
+      "name": "Runway 标准订阅",
+      "nameEn": "Runway Standard Subscription · 1 Month",
+      "desc": "Runway 生成式视频创作订阅（标准月订口径比价，实际周期以当日供货确认为准），含月度视频生成积分；成品号异常多端登录不保，含 7 天质保。",
+      "descEn": "Runway Standard subscription for AI video generation (monthly benchmark). 7-day warranty.",
+      "price": 258,
+      "originalPrice": 329,
+      "unit": "/ 月",
+      "tag": "推荐",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 7,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "Runway 标准订阅 · 1 个月",
+          "price": 258,
+          "save": "视频额度"
+        }
+      ]
+    },
+    {
+      "id": "tg-us-account",
+      "category": "Telegram",
+      "brand": "Telegram",
+      "name": "美区 +1 成品号",
+      "nameEn": "Telegram US (+1) Account",
+      "desc": "美区号码注册纯净号，含接码登录指引；首登质保 24 小时，登录后请立即开启两步验证。",
+      "descEn": "US +1 registered Telegram account, 24h first-login warranty.",
+      "price": 14.9,
+      "originalPrice": 25,
+      "unit": "/ 个",
+      "tag": "现货",
+      "tagTone": "ok",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "美区 +1 单账号",
+          "price": 14.9,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "tidal-family-1m",
+      "category": "视频创作",
+      "brand": "TIDAL",
+      "name": "HiFi 家庭组 · 1 个月",
+      "nameEn": "TIDAL HiFi Family · 1 Month",
+      "desc": "无损 HiRes FLAC 音质，家庭组独立席位，自动秒发邀请。",
+      "descEn": "Lossless HiRes FLAC audio, independent family seat.",
+      "price": 16.9,
+      "originalPrice": 29,
+      "unit": "/ 月",
+      "tag": "新品",
+      "tagTone": "new",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 30,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "1 个月席位",
+          "price": 16.9,
+          "save": ""
+        }
+      ]
+    },
+    {
+      "id": "x-account",
+      "category": "账号邮箱",
+      "brand": "X（Twitter）",
+      "name": "推特 / X 成品号",
+      "nameEn": "Twitter / X Account",
+      "desc": "海外环境注册的推特 / X 成品号，交付账密与辅助邮箱。登录后请立即改密、换绑邮箱并开 2FA；首登质保 24 小时，违规冻结不保。",
+      "descEn": "Twitter / X account with password and recovery email. 24-hour first-login warranty.",
+      "price": 5.9,
+      "originalPrice": 12,
+      "unit": "/ 个",
+      "tag": "爆款",
+      "tagTone": "hot",
+      "status": "ok",
+      "rawStatus": "ok",
+      "featured": false,
+      "salesCount": 0,
+      "warrantyDays": 1,
+      "cdkPrefix": "",
+      "stock": 99,
+      "specs": [
+        {
+          "label": "推特 / X 成品号（首登质保）",
+          "price": 5.9,
+          "save": ""
+        }
+      ]
+    }
+  ]
+}
